@@ -1,18 +1,6 @@
 import spacy
-import subprocess
-import sys
 
-def _load_model():
-    try:
-        return spacy.load("en_core_web_sm")
-    except OSError:
-        subprocess.run(
-            [sys.executable, "-m", "spacy", "download", "en_core_web_sm"],
-            check=True
-        )
-        return spacy.load("en_core_web_sm")
-
-nlp = _load_model()
+nlp = spacy.load("en_core_web_sm")
 
 def analyze_format(text):
     issues = []
