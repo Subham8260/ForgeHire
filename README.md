@@ -2,13 +2,16 @@
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3.9+-blue?style=for-the-badge&logo=python)
+![Python](https://img.shields.io/badge/Python-3.11+-blue?style=for-the-badge&logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.28+-red?style=for-the-badge&logo=streamlit)
 ![NLP](https://img.shields.io/badge/NLP-spaCy-green?style=for-the-badge)
 ![ML](https://img.shields.io/badge/ML-TF--IDF-orange?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-Ready-blue?style=for-the-badge&logo=docker)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&style=for-the-badge)](https://forgehire-j5kgmmapsrd7xgztcerc7n.streamlit.app)
 
 **One platform. Two modes. Candidates forge better resumes. HR hires smarter.**
+
+🚀 **[Try it Live →](https://forgehire-j5kgmmapsrd7xgztcerc7n.streamlit.app)**
 
 </div>
 
@@ -68,11 +71,10 @@ ForgeHire is a **dual-mode AI platform** that solves hiring from both sides:
 ## 🧠 Proportional Selection Algorithm
 
 The core HR engine uses a proportional formula that scales with any batch size:
-
 ```
-Selected  = max(1, round(total × 0.10))   ← Top 10%
-Waitlisted = max(1, round(total × 0.15))  ← Next 15%
-Rejected  = remaining                      ← Rest 75%
+Selected   = max(1, round(total × 0.10))   ← Top 10%
+Waitlisted = max(1, round(total × 0.15))   ← Next 15%
+Rejected   = remaining                      ← Rest 75%
 ```
 
 | Total Resumes | ✅ Selected | ⏳ Waitlisted | ❌ Rejected |
@@ -88,7 +90,6 @@ Rejected  = remaining                      ← Rest 75%
 ## 🤖 AI Scoring Engine
 
 Composite score formula used for ranking:
-
 ```
 Composite Score = ATS(50%) + JD Match(30%) + Section Quality(20%)
 ```
@@ -105,14 +106,13 @@ Built with:
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/ForgeHire.git
+git clone https://github.com/Subham8260/ForgeHire.git
 cd ForgeHire
 ```
 
 ### 2. Install dependencies
 ```bash
 pip install -r requirements.txt
-python -m spacy download en_core_web_sm
 ```
 
 ### 3. Run the app
@@ -125,7 +125,6 @@ Open in browser: `http://localhost:8501`
 ---
 
 ## 🐳 Docker Deployment
-
 ```bash
 docker build -t forgehire .
 docker run -p 8501:8501 forgehire
@@ -134,13 +133,11 @@ docker run -p 8501:8501 forgehire
 ---
 
 ## ☁️ Deploy on AWS EC2
-
 ```bash
 # On your EC2 instance (Free Tier)
-git clone https://github.com/YOUR_USERNAME/ForgeHire.git
+git clone https://github.com/Subham8260/ForgeHire.git
 cd ForgeHire
 pip install -r requirements.txt
-python -m spacy download en_core_web_sm
 streamlit run app.py --server.port 8501 --server.address 0.0.0.0
 ```
 
@@ -149,7 +146,6 @@ Open port **8501** in EC2 Security Group — done!
 ---
 
 ## 📁 Project Structure
-
 ```
 ForgeHire/
 ├── app.py                  ← Main app — both modes
@@ -183,13 +179,13 @@ ForgeHire/
 | PDF Processing | pdfplumber, python-docx |
 | Report Generation | ReportLab |
 | Database | SQLite |
-| Deployment | Docker, AWS EC2 |
+| Deployment | Streamlit Cloud (Live), Docker, AWS EC2 |
 
 ---
 
 ## 📝 Resume Line (for your CV)
 
-> *"Built ForgeHire — a dual-mode AI platform combining NLP-powered resume intelligence for candidates and bulk HR screening engine with proportional selection algorithm; processes 1000+ resumes, deployed with Docker on AWS EC2"*
+> *"Built ForgeHire — a dual-mode AI platform combining NLP-powered resume intelligence for candidates and bulk HR screening engine with proportional selection algorithm; processes 1000+ resumes, deployed live on Streamlit Cloud"*
 
 ---
 
