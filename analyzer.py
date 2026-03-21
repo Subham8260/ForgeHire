@@ -3,7 +3,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 import re
 
 SKILL_ALIASES = {
-    # Programming Languages
+    # ── Programming Languages ──────────────────────────────────────────
     "python": "python",
     "java": "java",
     "c++": "c++",
@@ -14,7 +14,7 @@ SKILL_ALIASES = {
     "swift": "swift",
     "typescript": "typescript",
 
-    # Web
+    # ── Web ────────────────────────────────────────────────────────────
     "html": "html",
     "css": "css",
     "javascript": "javascript",
@@ -26,7 +26,7 @@ SKILL_ALIASES = {
     "node": "node",
     "nodejs": "node",
 
-    # AI / ML / Data
+    # ── AI / ML / Data ─────────────────────────────────────────────────
     "ml": "machine learning",
     "machine learning": "machine learning",
     "deep learning": "deep learning",
@@ -51,7 +51,7 @@ SKILL_ALIASES = {
     "numpy": "numpy",
     "matplotlib": "matplotlib",
 
-    # Database
+    # ── Database ───────────────────────────────────────────────────────
     "sql": "sql",
     "mysql": "mysql",
     "postgresql": "postgresql",
@@ -60,7 +60,7 @@ SKILL_ALIASES = {
     "database": "database",
     "oracle": "oracle",
 
-    # Cloud & DevOps
+    # ── Cloud & DevOps ─────────────────────────────────────────────────
     "cloud": "cloud",
     "aws": "aws",
     "azure": "azure",
@@ -73,7 +73,7 @@ SKILL_ALIASES = {
     "git": "git",
     "linux": "linux",
 
-    # Tools & BI
+    # ── Tools & BI ─────────────────────────────────────────────────────
     "excel": "excel",
     "power bi": "power bi",
     "tableau": "tableau",
@@ -81,19 +81,254 @@ SKILL_ALIASES = {
     "hadoop": "hadoop",
     "etl": "etl",
 
-    # Security
+    # ── Security ───────────────────────────────────────────────────────
     "cyber security": "cyber security",
     "cybersecurity": "cyber security",
     "security": "security",
     "penetration": "penetration testing",
     "network": "networking",
+
+    # ── Accounting & Finance ───────────────────────────────────────────
+    "accounting": "accounting",
+    "accountant": "accounting",
+    "bookkeeping": "bookkeeping",
+    "tally": "tally",
+    "tally erp": "tally",
+    "tally prime": "tally",
+    "gst": "gst",
+    "taxation": "taxation",
+    "tax": "taxation",
+    "income tax": "taxation",
+    "tds": "tds",
+    "auditing": "auditing",
+    "audit": "auditing",
+    "financial analysis": "financial analysis",
+    "financial reporting": "financial reporting",
+    "financial modeling": "financial modeling",
+    "financial statements": "financial statements",
+    "balance sheet": "balance sheet",
+    "p&l": "profit and loss",
+    "profit and loss": "profit and loss",
+    "cash flow": "cash flow",
+    "budgeting": "budgeting",
+    "forecasting": "forecasting",
+    "variance analysis": "variance analysis",
+    "cost accounting": "cost accounting",
+    "management accounting": "management accounting",
+    "ifrs": "ifrs",
+    "ind as": "ind as",
+    "gaap": "gaap",
+
+    # ── ERP & Accounting Software ──────────────────────────────────────
+    "sap": "sap",
+    "sap fi": "sap",
+    "sap fico": "sap",
+    "quickbooks": "quickbooks",
+    "zoho books": "zoho books",
+    "busy": "busy accounting",
+    "marg": "marg erp",
+    "ms office": "ms office",
+    "microsoft office": "ms office",
+    "word": "ms word",
+    "powerpoint": "powerpoint",
+    "ms excel": "excel",
+    "advanced excel": "advanced excel",
+    "vlookup": "advanced excel",
+    "pivot table": "advanced excel",
+    "macros": "advanced excel",
+
+    # ── Banking & Investment ───────────────────────────────────────────
+    "banking": "banking",
+    "investment banking": "investment banking",
+    "equity research": "equity research",
+    "portfolio management": "portfolio management",
+    "mutual funds": "mutual funds",
+    "stock market": "stock market",
+    "derivatives": "derivatives",
+    "risk management": "risk management",
+    "credit analysis": "credit analysis",
+    "loan processing": "loan processing",
+    "kyc": "kyc",
+    "aml": "aml",
+    "nbfc": "nbfc",
+    "sebi": "sebi",
+    "rbi": "rbi",
+
+    # ── Business & Management ──────────────────────────────────────────
+    "business analysis": "business analysis",
+    "business analyst": "business analysis",
+    "business development": "business development",
+    "project management": "project management",
+    "operations": "operations management",
+    "supply chain": "supply chain",
+    "logistics": "logistics",
+    "procurement": "procurement",
+    "crm": "crm",
+    "salesforce": "salesforce",
+    "erp": "erp",
+    "mis": "mis reporting",
+    "mis reporting": "mis reporting",
+    "reporting": "mis reporting",
+
+    # ── Commerce & Economics ───────────────────────────────────────────
+    "economics": "economics",
+    "microeconomics": "economics",
+    "macroeconomics": "economics",
+    "econometrics": "econometrics",
+    "commerce": "commerce",
+    "b.com": "b.com",
+    "bba": "bba",
+    "mba": "mba",
+    "ca": "chartered accountant",
+    "chartered accountant": "chartered accountant",
+    "cma": "cma",
+    "cs": "company secretary",
+    "company secretary": "company secretary",
+    "cfa": "cfa",
+    "acca": "acca",
+
+    # ── Marketing & Sales ──────────────────────────────────────────────
+    "marketing": "marketing",
+    "digital marketing": "digital marketing",
+    "seo": "seo",
+    "sem": "sem",
+    "social media": "social media marketing",
+    "content writing": "content writing",
+    "copywriting": "copywriting",
+    "google analytics": "google analytics",
+    "email marketing": "email marketing",
+    "sales": "sales",
+    "lead generation": "lead generation",
+
+    # ── HR ─────────────────────────────────────────────────────────────
+    "human resources": "hr",
+    "hr": "hr",
+    "recruitment": "recruitment",
+    "payroll": "payroll",
+    "performance management": "performance management",
+    "training and development": "training and development",
+    "labour law": "labour law",
+    "labor law": "labour law",
+    "pf": "pf",
+    "esi": "esi",
+
+    # ── Legal ──────────────────────────────────────────────────────────
+    "legal": "legal",
+    "law": "law",
+    "llb": "llb",
+    "litigation": "litigation",
+    "legal drafting": "legal drafting",
+    "contract law": "contract law",
+    "corporate law": "corporate law",
+    "criminal law": "criminal law",
+    "civil law": "civil law",
+    "intellectual property": "intellectual property",
+    "ip": "intellectual property",
+    "legal research": "legal research",
+    "legal writing": "legal writing",
+    "compliance": "compliance",
+    "gdpr": "gdpr",
+
+    # ── Journalism & Media ─────────────────────────────────────────────
+    "journalism": "journalism",
+    "news writing": "news writing",
+    "editing": "editing",
+    "proofreading": "proofreading",
+    "content creation": "content creation",
+    "blogging": "blogging",
+    "script writing": "script writing",
+    "broadcasting": "broadcasting",
+    "photojournalism": "photojournalism",
+    "media": "media",
+    "public relations": "public relations",
+    "pr": "public relations",
+
+    # ── Psychology & Counselling ───────────────────────────────────────
+    "psychology": "psychology",
+    "counselling": "counselling",
+    "counseling": "counselling",
+    "psychotherapy": "psychotherapy",
+    "cognitive behavioral therapy": "cbt",
+    "cbt": "cbt",
+    "mental health": "mental health",
+    "child psychology": "child psychology",
+    "organizational psychology": "organizational psychology",
+    "research methods": "research methods",
+    "spss": "spss",
+
+    # ── Education & Teaching ───────────────────────────────────────────
+    "teaching": "teaching",
+    "lesson planning": "lesson planning",
+    "curriculum development": "curriculum development",
+    "classroom management": "classroom management",
+    "e-learning": "e-learning",
+    "instructional design": "instructional design",
+    "b.ed": "b.ed",
+    "tet": "tet",
+    "ctet": "ctet",
+    "tutoring": "tutoring",
+    "training": "training",
+
+    # ── Design & Creative ──────────────────────────────────────────────
+    "graphic design": "graphic design",
+    "ui design": "ui design",
+    "ux design": "ux design",
+    "ui/ux": "ui/ux design",
+    "figma": "figma",
+    "adobe photoshop": "photoshop",
+    "photoshop": "photoshop",
+    "illustrator": "illustrator",
+    "adobe illustrator": "illustrator",
+    "canva": "canva",
+    "indesign": "indesign",
+    "after effects": "after effects",
+    "premiere pro": "premiere pro",
+    "video editing": "video editing",
+    "animation": "animation",
+    "3d modeling": "3d modeling",
+    "blender": "blender",
+
+    # ── Social Work & NGO ──────────────────────────────────────────────
+    "social work": "social work",
+    "community development": "community development",
+    "ngo": "ngo",
+    "csr": "csr",
+    "fundraising": "fundraising",
+    "volunteer management": "volunteer management",
+    "policy research": "policy research",
+    "public policy": "public policy",
+
+    # ── Languages ──────────────────────────────────────────────────────
+    "english": "english",
+    "hindi": "hindi",
+    "french": "french",
+    "german": "german",
+    "spanish": "spanish",
+    "translation": "translation",
+    "interpretation": "interpretation",
+    "technical writing": "technical writing",
+    "creative writing": "creative writing",
+
+    # ── Soft Skills ────────────────────────────────────────────────────
+    "communication": "communication",
+    "leadership": "leadership",
+    "teamwork": "teamwork",
+    "problem solving": "problem solving",
+    "critical thinking": "critical thinking",
+    "time management": "time management",
+    "public speaking": "public speaking",
+    "presentation": "presentation skills",
+    "research": "research",
+    "analytical": "analytical skills",
+    "interpersonal": "interpersonal skills",
+    "negotiation": "negotiation",
+    "conflict resolution": "conflict resolution",
 }
 
 def extract_skills(text):
     text = text.lower()
     found = set()
     for alias, canonical in SKILL_ALIASES.items():
-        # use word boundary style check to avoid partial matches
         if re.search(r'\b' + re.escape(alias) + r'\b', text):
             found.add(canonical)
     return list(found)
